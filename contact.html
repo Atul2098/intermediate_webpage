@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Contact Us</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="contact.css" rel="stylesheet">
+</head>
+<body>
+  <header class="nav">
+    <div class="brand">WebDev Practice</div>
+    <nav class="menu">
+      <a href="index.html">Home</a>
+      <a href="contact.html" aria-current="page">Contact Form</a>
+      <a href="todo.html">To‑Do App</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Contact Us</h1>
+    <form id="contactForm" novalidate>
+      <div class="field">
+        <label for="name">Name <span aria-hidden="true">*</span></label>
+        <input id="name" name="name" type="text" placeholder="Jane Doe" required>
+        <p id="nameError" class="error" aria-live="polite"></p>
+      </div>
+
+      <div class="field">
+        <label for="email">Email <span aria-hidden="true">*</span></label>
+        <input id="email" name="email" type="email" placeholder="jane@example.com" required>
+        <p id="emailError" class="error" aria-live="polite"></p>
+      </div>
+
+      <div class="field">
+        <label for="subject">Subject</label>
+        <input id="subject" name="subject" type="text" placeholder="General inquiry">
+      </div>
+
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="How can we help?"></textarea>
+      </div>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </main>
+
+  <footer class="footer">© 2025 WebDev Practice</footer>
+  <script src="validate.js" defer></script>
+</body>
+</html>

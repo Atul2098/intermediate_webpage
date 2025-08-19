@@ -1,0 +1,126 @@
+:root {
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --panel: #111827;
+  --focus: #60a5fa;
+  --danger: #ef4444;
+  --primary: #22c55e;
+  --radius: 12px;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: linear-gradient(120deg, #0b1020, #121933);
+  color: var(--text);
+}
+
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px;
+  background: var(--panel);
+  color: var(--text);
+  border-bottom: 1px solid #1f2937;
+}
+
+.menu {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.menu a {
+  color: var(--text);
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+.menu a[aria-current="page"],
+.menu a:hover {
+  background: #1f2937;
+}
+
+.container {
+  max-width: 720px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background: rgba(17, 24, 39, 0.7);
+  border: 1px solid #1f2937;
+  border-radius: var(--radius);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  backdrop-filter: blur(8px);
+}
+
+h1 { margin-top: 0; }
+
+.field { margin-bottom: 1.25rem; }
+
+.field.inline label {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+label {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  color: var(--muted);
+}
+
+input,
+textarea,
+button {
+  width: 100%;
+  padding: 0.75rem 0.9rem;
+  border-radius: 10px;
+  border: 1px solid #334155;
+  background: #0b1220;
+  color: var(--text);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #6b7280;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--focus);
+  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.25);
+}
+
+.error {
+  min-height: 1.1em;
+  color: var(--danger);
+  font-size: 0.9rem;
+  margin: 0.35rem 0 0;
+}
+
+button {
+  background: var(--primary);
+  color: #04210c;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: transform 0.06s ease, filter 0.2s ease;
+}
+
+button:hover { filter: brightness(1.05); }
+button:active { transform: translateY(1px); }
+
+.footer {
+  color: var(--text);
+  text-align: center;
+  padding: 20px;
+  margin-top: 20px;
+}

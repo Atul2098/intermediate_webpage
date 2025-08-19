@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>To‑Do App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="todo.css" rel="stylesheet">
+</head>
+<body>
+  <header class="nav">
+    <div class="brand">WebDev Practice</div>
+    <nav class="menu">
+      <a href="index.html">Home</a>
+      <a href="contact.html">Contact Form</a>
+      <a href="todo.html" aria-current="page">To‑Do App</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <h1>To‑Do</h1>
+
+    <form id="todoForm" autocomplete="off">
+      <input id="task" type="text" placeholder="Add a task..." required>
+      <button type="submit">Add</button>
+    </form>
+
+    <ul id="list" aria-live="polite"></ul>
+  </main>
+
+  <footer class="footer">© 2025 WebDev Practice</footer>
+  <script src="todo.js" defer></script>
+</body>
+</html>
